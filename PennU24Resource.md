@@ -1,6 +1,6 @@
 Welcome to the PennU24Resource wiki!
 
-For general information please see the [https://jeffduda.github.io/PennU24Resource/](main project page)
+For general information please see the [main project page](https://jeffduda.github.io/PennU24Resource/)
 
 Here we would put link to various tutorials 
 - [[Example 1]]
